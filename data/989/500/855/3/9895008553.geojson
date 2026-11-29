@@ -9,6 +9,18 @@
     "geom:bbox":"43.88333,40.26667,43.88333,40.26667",
     "geom:latitude":40.26667,
     "geom:longitude":43.88333,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Karmrashen",
+    "gn:country_code":"AM",
+    "gn:dem":1135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":616560,
+    "gn:latitude":40.26667,
+    "gn:longitude":43.88333,
+    "gn:modification_date":"2018-10-23",
+    "gn:name":"Karmrashen",
+    "gn:timezone":"Asia/Yerevan",
     "iso:country":"AM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668083 (Aragatsotn), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 616560: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/616560"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008553,
-    "wof:lastmodified":1795735151,
+    "wof:lastmodified":1795932327,
     "wof:name":"Karmrashen",
     "wof:parent_id":85668083,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"44.87089,40.9719,44.87089,40.9719",
     "geom:latitude":40.9719,
     "geom:longitude":44.87089,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Dziategh",
+    "gn:country_code":"AM",
+    "gn:dem":1822,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13609260,
+    "gn:latitude":40.9719,
+    "gn:longitude":44.87089,
+    "gn:modification_date":"2026-04-18",
+    "gn:name":"Dziategh",
+    "gn:timezone":"Asia/Yerevan",
     "iso:country":"AM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668095 (Tavush), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13609260: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13609260"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008570,
-    "wof:lastmodified":1795735151,
+    "wof:lastmodified":1795932327,
     "wof:name":"Dziategh",
     "wof:parent_id":85668095,
     "wof:placetype":"locality",

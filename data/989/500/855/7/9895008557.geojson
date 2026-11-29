@@ -9,7 +9,20 @@
     "geom:bbox":"43.66018,40.14314,43.66018,40.14314",
     "geom:latitude":40.14314,
     "geom:longitude":43.66018,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"13156559",
+    "gn:asciiname":"Bagaran",
+    "gn:country_code":"AM",
+    "gn:dem":1166,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":823803,
+    "gn:latitude":40.14314,
+    "gn:longitude":43.66018,
+    "gn:modification_date":"2026-03-31",
+    "gn:name":"Bagaran",
     "gn:population":645,
+    "gn:timezone":"Asia/Yerevan",
     "iso:country":"AM",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108784581 (Bagaran), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 823803: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/823803"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895008557,
-    "wof:lastmodified":1795735151,
+    "wof:lastmodified":1795932327,
     "wof:name":"Bagaran",
     "wof:parent_id":1108784581,
     "wof:placetype":"locality",
