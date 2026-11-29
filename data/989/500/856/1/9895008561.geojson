@@ -9,7 +9,20 @@
     "geom:bbox":"46.19119,39.1517,46.19119,39.1517",
     "geom:latitude":39.1517,
     "geom:longitude":46.19119,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"13133008",
+    "gn:asciiname":"Babikavan",
+    "gn:country_code":"AM",
+    "gn:dem":1629,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132996,
+    "gn:latitude":39.1517,
+    "gn:longitude":46.19119,
+    "gn:modification_date":"2026-04-03",
+    "gn:name":"Babikavan",
     "gn:population":216,
+    "gn:timezone":"Asia/Yerevan",
     "iso:country":"AM",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108784393 (Lernadzor), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132996: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132996"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895008561,
-    "wof:lastmodified":1795735151,
+    "wof:lastmodified":1795932327,
     "wof:name":"Babikavan",
     "wof:parent_id":1108784393,
     "wof:placetype":"locality",

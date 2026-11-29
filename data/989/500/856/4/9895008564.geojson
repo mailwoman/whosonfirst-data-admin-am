@@ -9,6 +9,18 @@
     "geom:bbox":"45.50012,40.07928,45.50012,40.07928",
     "geom:latitude":40.07928,
     "geom:longitude":45.50012,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Tsovinar",
+    "gn:country_code":"AM",
+    "gn:dem":2338,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13428319,
+    "gn:latitude":40.07928,
+    "gn:longitude":45.50012,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Tsovinar",
+    "gn:timezone":"Asia/Yerevan",
     "iso:country":"AM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108784071 (Tzovinar), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13428319: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13428319"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895008564,
-    "wof:lastmodified":1795735151,
+    "wof:lastmodified":1795932327,
     "wof:name":"Tsovinar",
     "wof:parent_id":1108784071,
     "wof:placetype":"locality",

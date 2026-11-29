@@ -9,7 +9,20 @@
     "geom:bbox":"44.97608,41.18184,44.97608,41.18184",
     "geom:latitude":41.18184,
     "geom:longitude":44.97608,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"13156183",
+    "gn:asciiname":"Koghb",
+    "gn:country_code":"AM",
+    "gn:dem":750,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":616525,
+    "gn:latitude":41.18184,
+    "gn:longitude":44.97608,
+    "gn:modification_date":"2026-03-29",
+    "gn:name":"Koghb",
     "gn:population":4621,
+    "gn:timezone":"Asia/Yerevan",
     "iso:country":"AM",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108783051 (Koghb), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 616525: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/616525"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895008551,
-    "wof:lastmodified":1795735151,
+    "wof:lastmodified":1795932327,
     "wof:name":"Koghb",
     "wof:parent_id":1108783051,
     "wof:placetype":"locality",

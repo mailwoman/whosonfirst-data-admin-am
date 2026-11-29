@@ -9,6 +9,18 @@
     "geom:bbox":"45.68048,39.73889,45.68048,39.73889",
     "geom:latitude":39.73889,
     "geom:longitude":45.68048,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Ughedzor",
+    "gn:country_code":"AM",
+    "gn:dem":2408,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13157437,
+    "gn:latitude":39.73889,
+    "gn:longitude":45.68048,
+    "gn:modification_date":"2025-01-11",
+    "gn:name":"Ughedzor",
+    "gn:timezone":"Asia/Yerevan",
     "iso:country":"AM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108783027 (Gndevaz), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13157437: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13157437"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895008563,
-    "wof:lastmodified":1795735151,
+    "wof:lastmodified":1795932327,
     "wof:name":"Ughedzor",
     "wof:parent_id":1108783027,
     "wof:placetype":"locality",

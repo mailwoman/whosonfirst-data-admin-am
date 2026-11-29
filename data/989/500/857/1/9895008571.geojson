@@ -9,6 +9,18 @@
     "geom:bbox":"44.97238,40.90303,44.97238,40.90303",
     "geom:latitude":40.90303,
     "geom:longitude":44.97238,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Karnut",
+    "gn:country_code":"AM",
+    "gn:dem":1617,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":13631327,
+    "gn:latitude":40.90303,
+    "gn:longitude":44.97238,
+    "gn:modification_date":"2026-04-20",
+    "gn:name":"Karnut",
+    "gn:timezone":"Asia/Yerevan",
     "iso:country":"AM",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF localadmin 1108783321 (Tzaghkavan reg. Ijevan), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631327: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631327"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895008571,
-    "wof:lastmodified":1795735151,
+    "wof:lastmodified":1795932327,
     "wof:name":"Karnut",
     "wof:parent_id":1108783321,
     "wof:placetype":"locality",
